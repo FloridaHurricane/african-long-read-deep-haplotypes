@@ -1,0 +1,2623 @@
+{
+ "title": "Paper 5 pre-draft bonus checks",
+ "date": "2026-12-20",
+ "checkA_denisova_insertion": {
+  "breakpoint": {
+   "hgsvc3": {
+    "pos_GRCh38": 197817364,
+    "id": "chr1-197817365-INS-1153",
+    "representation": "symbolic <INS>; anchor base 197817364; insertion between 197817364 and 197817365"
+   },
+   "hprc": {
+    "pos_GRCh38": 197817365,
+    "id": ">3293880>3293883",
+    "ref": "TG",
+    "alt_length": 1155,
+    "note": "minigraph-cactus snarl replaces reference TG (197817365-197817366) with the 1155 bp ALT allele"
+   },
+   "inserted_sequence_definition": "INS = ALT[:-2] (ALT without its trailing TG). Verified because the reconstructed haplotype left_flank + ALT[:-2] + right_flank matches Denisova junction reads exactly (63/63 and 49/49), whereas ALT[2:] and ALT[1:-1] do not.",
+   "inserted_sequence_1153bp": "TAATGTTTATGGCTCAAATTAGGTAAAGTTAAATGTTAACCTGTAGAACATTGATACAAATAACTTTTGTTTAGCAGAGATGAAAATAACTTGTTGGTCCAGGCGCAGTGGCTCATGCCTGTAAACCCAGCACTTTGAGAGGTAGAGGCCAACAGATCACTTGAGGTCAGGAGTTCAAGACCAGCCTGGTCAACATGGTGAAACCCCATCTCTACTAAAAATACAAAAATTAGCCTGGTGTGGTGGTGCACACCTGTAATCCCAGCTACTTAGGAAGCTGAGATGGGAGAATCGCTTAAACCTGGGAGGTGGAGGTTGCAGTGAGCTGTGATCGCACCACTGCACTCCAGCCTGGGCAACAGAGTAAGATTCTGTCTCAAAAAAAAGAAAATAACTTGTTCCAGGCAGAATAATAACCCCCAAATTACAATTGTATTGCCTGAAGATCATTTAATCAACTTTACACTGAAATTCTGCATTCTTGTGCTAGCATTATTTTTCTTGCATTGACTGTATATTCTTCAGTCTATCCTACATTCCTTTAAACCAGGTTGCCCATATTCTGGTTCCTTCATTATTAAAATAAATACATGTTTAATGTGTGGTCACTACTTGAAATATGGGACTATCAAAAATGTCAAGATACTTTAGATAAAACAGAAAAATAAATATTTTATCATGGTATGTTATTCAATTGGGTAATGAAACCTTCTTTACAAATTATATTATGAAATATTTATTTTCTTTATAGTCAATTCTCATCTTATAAAATGTTTATTATCTCCTTTGTCATATTAACAGAAAAATAAAATCTTATGATAGCTGCTGAACCAGTAAGTTTTAACAGTGTATATATTTCCTCTTCCATGAAATACATAAGAAATATTTGATTATAATATTCAGATAAAGTAATGGAGTTATTCTTGATTTTTATATCTAATTGTCATCTAATGATTCCAAAAATTCAAACATTGAAGTTTGATGTACTATATACATGCATACCCACACACATTAACTGAAGGAAAGATATACTTTATTTTCCTTTTCATAAATTAATAAAAAATGTTATCTATACTTCATATTATTAATTAAGTAATGAGAAAGGACATTTTTATTTATTACTTTAGTAATCTACAACATTGATAAATTAAGT",
+   "hprc_alt_allele_1155bp": "TAATGTTTATGGCTCAAATTAGGTAAAGTTAAATGTTAACCTGTAGAACATTGATACAAATAACTTTTGTTTAGCAGAGATGAAAATAACTTGTTGGTCCAGGCGCAGTGGCTCATGCCTGTAAACCCAGCACTTTGAGAGGTAGAGGCCAACAGATCACTTGAGGTCAGGAGTTCAAGACCAGCCTGGTCAACATGGTGAAACCCCATCTCTACTAAAAATACAAAAATTAGCCTGGTGTGGTGGTGCACACCTGTAATCCCAGCTACTTAGGAAGCTGAGATGGGAGAATCGCTTAAACCTGGGAGGTGGAGGTTGCAGTGAGCTGTGATCGCACCACTGCACTCCAGCCTGGGCAACAGAGTAAGATTCTGTCTCAAAAAAAAGAAAATAACTTGTTCCAGGCAGAATAATAACCCCCAAATTACAATTGTATTGCCTGAAGATCATTTAATCAACTTTACACTGAAATTCTGCATTCTTGTGCTAGCATTATTTTTCTTGCATTGACTGTATATTCTTCAGTCTATCCTACATTCCTTTAAACCAGGTTGCCCATATTCTGGTTCCTTCATTATTAAAATAAATACATGTTTAATGTGTGGTCACTACTTGAAATATGGGACTATCAAAAATGTCAAGATACTTTAGATAAAACAGAAAAATAAATATTTTATCATGGTATGTTATTCAATTGGGTAATGAAACCTTCTTTACAAATTATATTATGAAATATTTATTTTCTTTATAGTCAATTCTCATCTTATAAAATGTTTATTATCTCCTTTGTCATATTAACAGAAAAATAAAATCTTATGATAGCTGCTGAACCAGTAAGTTTTAACAGTGTATATATTTCCTCTTCCATGAAATACATAAGAAATATTTGATTATAATATTCAGATAAAGTAATGGAGTTATTCTTGATTTTTATATCTAATTGTCATCTAATGATTCCAAAAATTCAAACATTGAAGTTTGATGTACTATATACATGCATACCCACACACATTAACTGAAGGAAAGATATACTTTATTTTCCTTTTCATAAATTAATAAAAAATGTTATCTATACTTCATATTATTAATTAAGTAATGAGAAAGGACATTTTTATTTATTACTTTAGTAATCTACAACATTGATAAATTAAGTTT",
+   "left_flank_100bp_hg19": "GGCCTTGAGTGATCCTCTGGCCTTGACCTCCAAAAATGTTGGAATTACAGGCATGAGCCACCATACCCAGCCATAAATGCACATTTGACTTGCAACTTAC",
+   "right_flank_100bp_hg19": "TGGTTTTTGAAGAGACAGGGTCTTTCTATGTTGTCTAGTTCCAAACTCCTGGCCTCAAGCAATCCTTCTGCCTTGGCCTCCCAAAGTACTGGAATTATAA"
+  },
+  "liftover": {
+   "chain": "track1_full_archaic/ref/hg38ToHg19.over.chain.gz",
+   "strand": "+",
+   "GRCh38_197806870_to_hg19": 197776000,
+   "GRCh38_197840870_to_hg19": 197810000,
+   "GRCh38_197817364_to_hg19": 197786494,
+   "GRCh38_197817365_to_hg19": 197786495,
+   "constant_offset_bp": 30870,
+   "breakpoint_hg19": "between hg19 chr1:197786494 (C) and 197786495 (T)",
+   "sequence_check": "hg19 and hg38 sequence across the breakpoint are identical (UCSC)."
+  },
+  "sources": {
+   "Denisova": "https://cdna.eva.mpg.de/denisova/alignments/T_hg19_1000g.bam (genome-wide; per-chromosome realigned Denisova BAMs have no .bai)",
+   "AltaiNea": "https://cdna.eva.mpg.de/neandertal/altai/AltaiNeandertal/bam/AltaiNea.hg19_1000g.1.dq.bam",
+   "Vindija": "https://cdna.eva.mpg.de/neandertal/Vindija/bam/Pruefer_etal_2017/Vindija33.19/Vi33.19.chr1.indel_realn.bam",
+   "Chagyrskaya": "https://cdna.eva.mpg.de/neandertal/Chagyrskaya/BAM/chr1.rh.bam (chr1-reali.bam byte offsets did not match its .bai; chr1.rh.bam + chr1.rh.bam.bai used)",
+   "method": "Pure-python BGZF/BAI byte-range reader (samtools not installed), virtual-offset aware; slice hg19 chr1:197784494-197788494 (+/-2 kb)."
+  },
+  "insertion_sequence_characterization": {
+   "length": 1153,
+   "gc_fraction": 0.3174,
+   "base_counts": {
+    "T": 390,
+    "A": 397,
+    "G": 179,
+    "C": 187
+   },
+   "contains_alu_like_segment": true,
+   "alu_evidence": "Forward strand contains canonical Alu motifs: GGCGCAGTGGCTCA at insertion offset 101, GCCTGTAAACCC at 116, AGCACTTTGA at 128, and the Alu middle A-rich linker (TGTCTCAAAAAAAAG) near offset 378. The Alu-like block spans roughly offsets ~95-400.",
+   "remainder": "The ~700 bp after the Alu-like block is AT-rich (100 bp window GC 0.19-0.33) and has no long terminal poly(A) in either orientation (longest A-run 8).",
+   "simple_repeat_or_vntr": false,
+   "tandem_note": "No tandem repeat periodicity found (no period with >=25 consecutive periodic matches) and no duplicated internal segment; not a VNTR.",
+   "local_similarity": "0 of the insertion 20-mers occur in the +/-2 kb hg19 flanks in either orientation; 14-mer matches to the local reference are restricted to shared Alu motifs (insertion site lies inside a reference AluJr, GRCh38 chr1:197817190-197817486, minus strand).",
+   "classification": "Composite insertion containing one Alu-derived segment embedded in AT-rich non-Alu sequence (Alu-containing composite, not a solo Alu of ~300 bp, not VNTR/simple repeat). Exact mobile-element family of the non-Alu portion not resolved.",
+   "target_site_duplication": "No clear TSD detected at the junctions."
+  },
+  "denisova_junction_reads": [
+   {
+    "start": 197786378,
+    "end": 197786496,
+    "mapq": 37,
+    "cigar": "119M",
+    "seq": "CCTGGTCTTGAACTCCTGGCCTTGAGTGATCCTCTGGCCTTGACCTCCAAAAATGTTGGAATTACAGGCATGAGCCACCATACCCAGCCATAAATGCACATTTGACTTGCAACTTACTA",
+    "match_to_insertion_haplotype": "119/119",
+    "match_to_reference": "118/119",
+    "insertion_bases_covered": 2,
+    "crosses_left_junction": true,
+    "crosses_right_junction": false
+   },
+   {
+    "start": 197786443,
+    "end": 197786503,
+    "mapq": 37,
+    "cigar": "53M2I8M",
+    "seq": "AGGCATGAGCCACCATACCCAGCCATAAATGCACATTTGACTTGCAACTTACTAATGTTTATG",
+    "match_to_insertion_haplotype": "63/63",
+    "match_to_reference": "57/63",
+    "insertion_bases_covered": 11,
+    "crosses_left_junction": true,
+    "crosses_right_junction": false
+   },
+   {
+    "start": 197786448,
+    "end": 197786496,
+    "mapq": 37,
+    "cigar": "49M",
+    "seq": "TGAGCCACCATACCCAGCCATAAATGCACATTTGACTTGCAACTTACTA",
+    "match_to_insertion_haplotype": "49/49",
+    "match_to_reference": "48/49",
+    "insertion_bases_covered": 2,
+    "crosses_left_junction": true,
+    "crosses_right_junction": false
+   },
+   {
+    "start": 197786449,
+    "end": 197786497,
+    "mapq": 37,
+    "cigar": "49M",
+    "seq": "GAGCCACCATACCCAGCCATAAATGCACATTTGACTTGCAACTTACTAA",
+    "match_to_insertion_haplotype": "49/49",
+    "match_to_reference": "47/49",
+    "insertion_bases_covered": 3,
+    "crosses_left_junction": true,
+    "crosses_right_junction": false
+   },
+   {
+    "start": 197786488,
+    "end": 197786570,
+    "mapq": 37,
+    "cigar": "7M2I76M",
+    "seq": "AAATTACGTTTGTTTTTGAAGAGACAGGGTCTTTCTATGTTGTCTAGTTCCAAACTCCTGGCCTCAAGCAATCCTTCTGCCTTGG",
+    "match_to_insertion_haplotype": "83/85",
+    "match_to_reference": "76/85",
+    "insertion_bases_covered": 9,
+    "crosses_left_junction": false,
+    "crosses_right_junction": true
+   },
+   {
+    "start": 197786491,
+    "end": 197786573,
+    "mapq": 37,
+    "cigar": "4M2I79M",
+    "seq": "TTACGTTTGTTTTTGAAGAGACAGGGTCTTTCTATGTTGTCTAGTTCCAAACTCCTGGCCTCAAGCAATCCTTCTGCCTTGGCCT",
+    "match_to_insertion_haplotype": "83/85",
+    "match_to_reference": "78/85",
+    "insertion_bases_covered": 6,
+    "crosses_left_junction": false,
+    "crosses_right_junction": true
+   }
+  ],
+  "genomes": {
+   "Denisova": {
+    "reads_in_pm2kb_slice": 1841,
+    "spanning_reads_ge10bp_both_sides": 0,
+    "spanning_reads_ge10bp_both_sides_mapq25": 0,
+    "reference_spanning_unclipped_matching_ref": 0,
+    "spanning_not_matching_ref": 0,
+    "insertion_junction_support_reads": 4,
+    "insertion_support_left_junction": 2,
+    "insertion_support_right_junction": 2,
+    "soft_clipped_reads_terminating_within_5bp": [],
+    "soft_clipped_reads_total_in_slice": 0,
+    "soft_clipped_ge5_total_in_slice": 0,
+    "depth_mapq25_pm500_mean": 26.3,
+    "depth_mapq25_pm500_min": 3,
+    "depth_mapq25_at_breakpoint": 6,
+    "depth_mapq25_profile_pm100_step10": {
+     "197786394": 26,
+     "197786404": 28,
+     "197786414": 27,
+     "197786424": 22,
+     "197786434": 23,
+     "197786444": 20,
+     "197786454": 16,
+     "197786464": 13,
+     "197786474": 11,
+     "197786484": 7,
+     "197786494": 6,
+     "197786504": 3,
+     "197786514": 5,
+     "197786524": 11,
+     "197786534": 15,
+     "197786544": 14,
+     "197786554": 18,
+     "197786564": 18,
+     "197786574": 22,
+     "197786584": 27,
+     "197786594": 31
+    },
+    "depth_mapq25_flanks_mean_excluding_pm150": 28.21,
+    "reads_pm500": 465,
+    "mapq0_reads_pm500": 32,
+    "X0_alt_hits_distribution_pm500": {
+     "1": 433,
+     "2": 12,
+     "3": 3,
+     "66": 1,
+     "10": 2,
+     "4": 4,
+     "8": 1,
+     "706": 1,
+     "5": 1,
+     "87": 1,
+     "246": 1,
+     "1197": 1,
+     "1249": 1,
+     "126": 1,
+     "186": 1,
+     "13": 1
+    },
+    "paired_reads_in_slice": 0,
+    "paired_reads_with_mate_unmapped_or_other_chrom_or_tlen_gt1000": 0,
+    "read_length_median": 59.0,
+    "spanning_reads_reference_configuration": 0,
+    "spanning_reads_with_single_base_substitutions_note": [],
+    "verdict": "Insertion PRESENT (both junctions; no reference-spanning reads). Consistent with homozygous insertion, since 0 of 6 junction-informative reads show the reference junction; zygosity cannot be proven from short reads alone."
+   },
+   "AltaiNea": {
+    "reads_in_pm2kb_slice": 3052,
+    "spanning_reads_ge10bp_both_sides": 37,
+    "spanning_reads_ge10bp_both_sides_mapq25": 37,
+    "reference_spanning_unclipped_matching_ref": 37,
+    "spanning_not_matching_ref": 0,
+    "insertion_junction_support_reads": 0,
+    "insertion_support_left_junction": 0,
+    "insertion_support_right_junction": 0,
+    "soft_clipped_reads_terminating_within_5bp": [],
+    "soft_clipped_reads_total_in_slice": 0,
+    "soft_clipped_ge5_total_in_slice": 0,
+    "depth_mapq25_pm500_mean": 51.88,
+    "depth_mapq25_pm500_min": 24,
+    "depth_mapq25_at_breakpoint": 54,
+    "depth_mapq25_profile_pm100_step10": {
+     "197786394": 49,
+     "197786404": 47,
+     "197786414": 47,
+     "197786424": 50,
+     "197786434": 51,
+     "197786444": 51,
+     "197786454": 51,
+     "197786464": 49,
+     "197786474": 54,
+     "197786484": 51,
+     "197786494": 54,
+     "197786504": 46,
+     "197786514": 43,
+     "197786524": 42,
+     "197786534": 43,
+     "197786544": 40,
+     "197786554": 40,
+     "197786564": 36,
+     "197786574": 32,
+     "197786584": 35,
+     "197786594": 41
+    },
+    "depth_mapq25_flanks_mean_excluding_pm150": 53.42,
+    "reads_pm500": 869,
+    "mapq0_reads_pm500": 55,
+    "X0_alt_hits_distribution_pm500": {
+     "1.0": 479,
+     "1": 335,
+     "6.0": 4,
+     "4.0": 6,
+     "17.0": 1,
+     "3.0": 5,
+     "2.0": 8,
+     "3": 3,
+     "13.0": 2,
+     "2": 8,
+     "11": 1,
+     "4": 5,
+     "5": 1,
+     "72": 1,
+     "73": 1,
+     "25.0": 1,
+     "13": 1,
+     "74": 1,
+     "7": 1,
+     "46": 1,
+     "7.0": 1,
+     "853": 1,
+     "180.0": 1,
+     "49.0": 1
+    },
+    "paired_reads_in_slice": 118,
+    "paired_reads_with_mate_unmapped_or_other_chrom_or_tlen_gt1000": 12,
+    "read_length_median": 61.0,
+    "spanning_reads_reference_configuration": 37,
+    "spanning_reads_with_single_base_substitutions_note": [],
+    "verdict": "Insertion ABSENT (homozygous reference)"
+   },
+   "Vindija": {
+    "reads_in_pm2kb_slice": 2332,
+    "spanning_reads_ge10bp_both_sides": 32,
+    "spanning_reads_ge10bp_both_sides_mapq25": 32,
+    "reference_spanning_unclipped_matching_ref": 29,
+    "spanning_not_matching_ref": 3,
+    "insertion_junction_support_reads": 0,
+    "insertion_support_left_junction": 0,
+    "insertion_support_right_junction": 0,
+    "soft_clipped_reads_terminating_within_5bp": [],
+    "soft_clipped_reads_total_in_slice": 0,
+    "soft_clipped_ge5_total_in_slice": 0,
+    "depth_mapq25_pm500_mean": 29.15,
+    "depth_mapq25_pm500_min": 8,
+    "depth_mapq25_at_breakpoint": 43,
+    "depth_mapq25_profile_pm100_step10": {
+     "197786394": 28,
+     "197786404": 35,
+     "197786414": 39,
+     "197786424": 46,
+     "197786434": 46,
+     "197786444": 34,
+     "197786454": 32,
+     "197786464": 39,
+     "197786474": 43,
+     "197786484": 43,
+     "197786494": 43,
+     "197786504": 43,
+     "197786514": 33,
+     "197786524": 36,
+     "197786534": 37,
+     "197786544": 36,
+     "197786554": 34,
+     "197786564": 28,
+     "197786574": 23,
+     "197786584": 23,
+     "197786594": 22
+    },
+    "depth_mapq25_flanks_mean_excluding_pm150": 27.41,
+    "reads_pm500": 733,
+    "mapq0_reads_pm500": 112,
+    "X0_alt_hits_distribution_pm500": {
+     "1": 620,
+     "2": 31,
+     "5": 4,
+     "8": 4,
+     "10": 3,
+     "3": 15,
+     "12": 1,
+     "4": 11,
+     "16": 2,
+     "13": 2,
+     "14": 3,
+     "9": 2,
+     "19": 3,
+     "73": 1,
+     "17": 1,
+     "6": 1,
+     "7": 4,
+     "135": 1,
+     "280": 1,
+     "15": 1,
+     "28": 2,
+     "23": 1,
+     "94": 1,
+     "32": 1,
+     "25": 2,
+     "29": 1,
+     "85": 1,
+     "42": 1,
+     "254": 1,
+     "276": 1,
+     "318": 1,
+     "18": 1,
+     "78": 1,
+     "82": 1,
+     "22": 1,
+     "177": 1,
+     "1809": 1,
+     "908": 1,
+     "203": 1,
+     "217": 1
+    },
+    "paired_reads_in_slice": 4,
+    "paired_reads_with_mate_unmapped_or_other_chrom_or_tlen_gt1000": 0,
+    "read_length_median": 48.5,
+    "spanning_reads_reference_configuration": 32,
+    "spanning_reads_with_single_base_substitutions_note": [
+     {
+      "start": 197786447,
+      "end": 197786518,
+      "mapq": 37,
+      "cigar": "72M",
+      "left10": "TGCAACTTAC",
+      "right10": "TGATTTTTGA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     },
+     {
+      "start": 197786454,
+      "end": 197786504,
+      "mapq": 25,
+      "cigar": "51M",
+      "left10": "TGCAACTTAC",
+      "right10": "TTGTTTTTAA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     },
+     {
+      "start": 197786456,
+      "end": 197786539,
+      "mapq": 37,
+      "cigar": "84M",
+      "left10": "TGCAACTTAC",
+      "right10": "TGATTTTTGA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     }
+    ],
+    "verdict": "Insertion ABSENT (homozygous reference)"
+   },
+   "Chagyrskaya": {
+    "reads_in_pm2kb_slice": 1692,
+    "spanning_reads_ge10bp_both_sides": 30,
+    "spanning_reads_ge10bp_both_sides_mapq25": 30,
+    "reference_spanning_unclipped_matching_ref": 27,
+    "spanning_not_matching_ref": 3,
+    "insertion_junction_support_reads": 0,
+    "insertion_support_left_junction": 0,
+    "insertion_support_right_junction": 0,
+    "soft_clipped_reads_terminating_within_5bp": [],
+    "soft_clipped_reads_total_in_slice": 0,
+    "soft_clipped_ge5_total_in_slice": 0,
+    "depth_mapq25_pm500_mean": 29.32,
+    "depth_mapq25_pm500_min": 14,
+    "depth_mapq25_at_breakpoint": 33,
+    "depth_mapq25_profile_pm100_step10": {
+     "197786394": 18,
+     "197786404": 21,
+     "197786414": 22,
+     "197786424": 28,
+     "197786434": 29,
+     "197786444": 30,
+     "197786454": 36,
+     "197786464": 36,
+     "197786474": 38,
+     "197786484": 37,
+     "197786494": 33,
+     "197786504": 33,
+     "197786514": 35,
+     "197786524": 38,
+     "197786534": 37,
+     "197786544": 31,
+     "197786554": 28,
+     "197786564": 25,
+     "197786574": 34,
+     "197786584": 36,
+     "197786594": 38
+    },
+    "depth_mapq25_flanks_mean_excluding_pm150": 28.43,
+    "reads_pm500": 512,
+    "mapq0_reads_pm500": 35,
+    "X0_alt_hits_distribution_pm500": {
+     "1": 477,
+     "2": 10,
+     "4": 4,
+     "9": 1,
+     "3": 5,
+     "86": 1,
+     "29": 1,
+     "11": 1,
+     "7": 2,
+     "22": 1,
+     "5": 2,
+     "93": 1,
+     "743": 1,
+     "21": 1,
+     "39": 1,
+     "6": 1,
+     "66": 1,
+     "108": 1
+    },
+    "paired_reads_in_slice": 132,
+    "paired_reads_with_mate_unmapped_or_other_chrom_or_tlen_gt1000": 0,
+    "read_length_median": 63.0,
+    "spanning_reads_reference_configuration": 30,
+    "spanning_reads_with_single_base_substitutions_note": [
+     {
+      "start": 197786439,
+      "end": 197786514,
+      "mapq": 60,
+      "cigar": "76M",
+      "left10": "TGCAACTTAT",
+      "right10": "TGGTTTTTGA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     },
+     {
+      "start": 197786465,
+      "end": 197786530,
+      "mapq": 37,
+      "cigar": "66M",
+      "left10": "TGCANCTTAC",
+      "right10": "TGGTTTTTGA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     },
+     {
+      "start": 197786470,
+      "end": 197786545,
+      "mapq": 60,
+      "cigar": "76M",
+      "left10": "TGCAATTTAC",
+      "right10": "TGGTTTTTGA",
+      "matches_reference_junction": false,
+      "indel_near": false
+     }
+    ],
+    "verdict": "Insertion ABSENT (homozygous reference)"
+   }
+  },
+  "denisova_junction_read_summary": {
+   "junction_informative_reads": 6,
+   "left_junction_reads": 4,
+   "right_junction_reads": 2,
+   "note": "4 reads carry >=3 inserted bases and match the insertion haplotype better (counted as insertion_junction_support_reads). Two more reads (197786378-197786496 and 197786448-197786496) end exactly 2 bp past the breakpoint with ...ACTTACTA, where the reference is ...ACTTACTG and the insertion haplotype is ...ACTTACTA; both match the insertion haplotype 100% and differ from reference only at that diagnostic base. All 6 informative reads support the insertion; 0 support the reference junction.",
+   "soft_clips": "None of the four BAMs has any soft-clipped reads in the +/-2 kb slice (indel-realigned BAMs), so insertion evidence appears as aligned mismatches / 2 bp insertion CIGAR ops at the junctions rather than soft clips.",
+   "depth": "Denisova MAPQ>=25 depth at the breakpoint is 6, versus ~28 mean in the +/-500 bp flanks (excluding +/-150 bp); the Neanderthals show no dip (Altai 54, Vindija 43, Chagyrskaya 33 at the breakpoint)."
+  },
+  "download_bytes": {
+   "total_bytes_this_run": 34686048,
+   "total_MB": 34.686,
+   "cap_MB": 50,
+   "under_cap": true,
+   "by_source_bytes": {
+    "UCSC": 10371,
+    "Denisova": 13019192,
+    "AltaiNea": 6889936,
+    "Vindija": 8192502,
+    "Chagyrskaya": 6574047
+   },
+   "n_ledger_entries": 135
+  }
+ },
+ "checkB_carrier_cooccurrence": {
+  "n_haplotypes": 219,
+  "n_samples": 108,
+  "carriers": {
+   "chr1": {
+    "label": "chr1:197.78Mb",
+    "n": 11,
+    "haplotypes": [
+     "G:HG03371.h2",
+     "G:NA19331.h1",
+     "G:NA19347.h2",
+     "G:NA19434.h1",
+     "G:NA19434.h2",
+     "G:NA19705.h1",
+     "G:NA19983.h1",
+     "H:HG01891.h2",
+     "H:HG03579.h1",
+     "H:NA20129.h1",
+     "H:NA21309.h2"
+    ],
+    "superpops": {
+     "AFR": 10,
+     "UNK": 1
+    },
+    "pops": {
+     "ESN": 1,
+     "LWK": 4,
+     "ASW": 3,
+     "ACB": 1,
+     "MSL": 1,
+     "UNK": 1
+    },
+    "non_african": [
+     "H:NA21309.h2"
+    ]
+   },
+   "blockD": {
+    "label": "chr10 Block D",
+    "n": 10,
+    "haplotypes": [
+     "G:HG03520.h1",
+     "G:NA19239.h1",
+     "G:NA19240.h1",
+     "G:NA19434.h1",
+     "G:NA21487.h1",
+     "H:HG02145.h2",
+     "H:HG02572.h1",
+     "H:HG02572.h2",
+     "H:HG02886.h1",
+     "H:HG03579.h1"
+    ],
+    "superpops": {
+     "AFR": 9,
+     "UNK": 1
+    },
+    "pops": {
+     "ESN": 1,
+     "YRI": 2,
+     "LWK": 1,
+     "UNK": 1,
+     "ACB": 1,
+     "GWD": 3,
+     "MSL": 1
+    },
+    "non_african": [
+     "G:NA21487.h1"
+    ]
+   },
+   "chr18": {
+    "label": "chr18:77.97Mb (PARD6G)",
+    "n": 11,
+    "haplotypes": [
+     "G:HG01890.h2",
+     "G:HG02769.h1",
+     "G:HG02769.h2",
+     "G:HG02818.h2",
+     "G:NA19347.h1",
+     "G:NA20355.h2",
+     "G:NA21487.h1",
+     "H:HG01243.h2",
+     "H:HG01891.h2",
+     "H:HG02818.h2",
+     "H:HG03453.h1"
+    ],
+    "superpops": {
+     "AFR": 9,
+     "UNK": 1,
+     "AMR": 1
+    },
+    "pops": {
+     "ACB": 2,
+     "GWD": 4,
+     "LWK": 1,
+     "ASW": 1,
+     "UNK": 1,
+     "PUR": 1,
+     "MSL": 1
+    },
+    "non_african": [
+     "G:NA21487.h1",
+     "H:HG01243.h2"
+    ]
+   },
+   "chr19": {
+    "label": "chr19:50.49Mb (VRK3)",
+    "n": 23,
+    "haplotypes": [
+     "G:HG00732.h2",
+     "G:HG00733.h2",
+     "G:HG02011.h1",
+     "G:HG02282.h1",
+     "G:HG02554.h1",
+     "G:HG02769.h2",
+     "G:HG02953.h1",
+     "G:HG03371.h2",
+     "G:NA19129.h1",
+     "G:NA19239.h1",
+     "G:NA19317.h2",
+     "G:NA19331.h2",
+     "H:HG00733.h2",
+     "H:HG00735.h1",
+     "H:HG01109.h2",
+     "H:HG02630.h1",
+     "H:HG02630.h2",
+     "H:HG02886.h2",
+     "H:HG03098.h1",
+     "H:HG03486.h2",
+     "H:NA18906.h1",
+     "H:NA18906.h2",
+     "H:NA20129.h1"
+    ],
+    "superpops": {
+     "AMR": 5,
+     "AFR": 18
+    },
+    "pops": {
+     "PUR": 5,
+     "ACB": 3,
+     "GWD": 4,
+     "ESN": 2,
+     "YRI": 4,
+     "LWK": 2,
+     "MSL": 2,
+     "ASW": 1
+    },
+    "non_african": [
+     "G:HG00732.h2",
+     "G:HG00733.h2",
+     "H:HG00733.h2",
+     "H:HG00735.h1",
+     "H:HG01109.h2"
+    ]
+   },
+   "chr5": {
+    "label": "chr5:99.49Mb",
+    "n": 26,
+    "haplotypes": [
+     "G:HG02011.h1",
+     "G:HG02011.h2",
+     "G:HG02282.h2",
+     "G:HG02587.h1",
+     "G:HG02666.h1",
+     "G:HG02666.h2",
+     "G:HG02769.h1",
+     "G:HG03248.h2",
+     "G:HG03456.h1",
+     "G:NA19238.h2",
+     "G:NA19240.h2",
+     "G:NA19331.h2",
+     "G:NA19347.h1",
+     "G:NA19384.h1",
+     "G:NA20355.h1",
+     "G:NA21487.h2",
+     "H:HG00741.h2",
+     "H:HG02257.h1",
+     "H:HG02559.h1",
+     "H:HG02559.h2",
+     "H:HG02572.h2",
+     "H:HG02723.h2",
+     "H:HG02886.h1",
+     "H:HG03098.h1",
+     "H:HG03486.h2",
+     "H:NA18906.h2"
+    ],
+    "superpops": {
+     "AFR": 22,
+     "UNK": 3,
+     "AMR": 1
+    },
+    "pops": {
+     "ACB": 4,
+     "GWD": 8,
+     "MSL": 3,
+     "YRI": 3,
+     "LWK": 3,
+     "ASW": 1,
+     "UNK": 3,
+     "PUR": 1
+    },
+    "non_african": [
+     "G:NA21487.h2",
+     "H:HG00741.h2",
+     "H:HG02559.h1",
+     "H:HG02559.h2"
+    ]
+   },
+   "chr22": {
+    "label": "chr22:32.29Mb",
+    "n": 13,
+    "haplotypes": [
+     "G:HG02282.h2",
+     "G:HG02587.h1",
+     "G:HG02769.h1",
+     "G:HG03065.h1",
+     "G:HG03371.h2",
+     "G:HG03452.h1",
+     "G:NA19238.h2",
+     "G:NA19239.h1",
+     "G:NA19240.h2",
+     "G:NA19317.h1",
+     "G:NA19347.h1",
+     "G:NA19347.h2",
+     "G:NA19705.h2"
+    ],
+    "superpops": {
+     "AFR": 13
+    },
+    "pops": {
+     "ACB": 1,
+     "GWD": 2,
+     "MSL": 2,
+     "ESN": 1,
+     "YRI": 3,
+     "LWK": 3,
+     "ASW": 1
+    },
+    "non_african": []
+   }
+  },
+  "pairwise_haplotype": [
+   {
+    "a": "chr1:197.78Mb",
+    "b": "chr10 Block D",
+    "n_a": 11,
+    "n_b": 10,
+    "overlap_haps": 2,
+    "expected_if_independent": 0.502,
+    "shared_haplotypes": [
+     "G:NA19434.h1",
+     "H:HG03579.h1"
+    ],
+    "table": [
+     [
+      2,
+      9
+     ],
+     [
+      8,
+      200
+     ]
+    ],
+    "fisher_p_two_sided": 0.08286487205931493,
+    "individuals_a": 10,
+    "individuals_b": 9,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "HG03579",
+     "NA19434"
+    ],
+    "fisher_p_individual": 0.1953437884811718
+   },
+   {
+    "a": "chr1:197.78Mb",
+    "b": "chr18:77.97Mb (PARD6G)",
+    "n_a": 11,
+    "n_b": 11,
+    "overlap_haps": 1,
+    "expected_if_independent": 0.553,
+    "shared_haplotypes": [
+     "H:HG01891.h2"
+    ],
+    "table": [
+     [
+      1,
+      10
+     ],
+     [
+      10,
+      198
+     ]
+    ],
+    "fisher_p_two_sided": 0.4404397839748707,
+    "individuals_a": 10,
+    "individuals_b": 9,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "HG01891",
+     "NA19347"
+    ],
+    "fisher_p_individual": 0.1953437884811718
+   },
+   {
+    "a": "chr1:197.78Mb",
+    "b": "chr19:50.49Mb (VRK3)",
+    "n_a": 11,
+    "n_b": 23,
+    "overlap_haps": 2,
+    "expected_if_independent": 1.155,
+    "shared_haplotypes": [
+     "G:HG03371.h2",
+     "H:NA20129.h1"
+    ],
+    "table": [
+     [
+      2,
+      9
+     ],
+     [
+      21,
+      187
+     ]
+    ],
+    "fisher_p_two_sided": 0.324486750694736,
+    "individuals_a": 10,
+    "individuals_b": 20,
+    "overlap_individuals": 3,
+    "shared_individuals": [
+     "HG03371",
+     "NA19331",
+     "NA20129"
+    ],
+    "fisher_p_individual": 0.3895170438385586
+   },
+   {
+    "a": "chr1:197.78Mb",
+    "b": "chr5:99.49Mb",
+    "n_a": 11,
+    "n_b": 26,
+    "overlap_haps": 0,
+    "expected_if_independent": 1.306,
+    "shared_haplotypes": [],
+    "table": [
+     [
+      0,
+      11
+     ],
+     [
+      26,
+      182
+     ]
+    ],
+    "fisher_p_two_sided": 0.3689175195563537,
+    "individuals_a": 10,
+    "individuals_b": 23,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "NA19331",
+     "NA19347"
+    ],
+    "fisher_p_individual": 1.0
+   },
+   {
+    "a": "chr1:197.78Mb",
+    "b": "chr22:32.29Mb",
+    "n_a": 11,
+    "n_b": 13,
+    "overlap_haps": 2,
+    "expected_if_independent": 0.653,
+    "shared_haplotypes": [
+     "G:HG03371.h2",
+     "G:NA19347.h2"
+    ],
+    "table": [
+     [
+      2,
+      9
+     ],
+     [
+      11,
+      197
+     ]
+    ],
+    "fisher_p_two_sided": 0.13208124519680864,
+    "individuals_a": 10,
+    "individuals_b": 12,
+    "overlap_individuals": 3,
+    "shared_individuals": [
+     "HG03371",
+     "NA19347",
+     "NA19705"
+    ],
+    "fisher_p_individual": 0.08090078427609544
+   },
+   {
+    "a": "chr10 Block D",
+    "b": "chr18:77.97Mb (PARD6G)",
+    "n_a": 10,
+    "n_b": 11,
+    "overlap_haps": 1,
+    "expected_if_independent": 0.502,
+    "shared_haplotypes": [
+     "G:NA21487.h1"
+    ],
+    "table": [
+     [
+      1,
+      9
+     ],
+     [
+      10,
+      199
+     ]
+    ],
+    "fisher_p_two_sided": 0.40935310530680796,
+    "individuals_a": 9,
+    "individuals_b": 9,
+    "overlap_individuals": 1,
+    "shared_individuals": [
+     "NA21487"
+    ],
+    "fisher_p_individual": 0.5574390836646445
+   },
+   {
+    "a": "chr10 Block D",
+    "b": "chr19:50.49Mb (VRK3)",
+    "n_a": 10,
+    "n_b": 23,
+    "overlap_haps": 1,
+    "expected_if_independent": 1.05,
+    "shared_haplotypes": [
+     "G:NA19239.h1"
+    ],
+    "table": [
+     [
+      1,
+      9
+     ],
+     [
+      22,
+      187
+     ]
+    ],
+    "fisher_p_two_sided": 1.0,
+    "individuals_a": 9,
+    "individuals_b": 20,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "HG02886",
+     "NA19239"
+    ],
+    "fisher_p_individual": 0.6713351577402754
+   },
+   {
+    "a": "chr10 Block D",
+    "b": "chr5:99.49Mb",
+    "n_a": 10,
+    "n_b": 26,
+    "overlap_haps": 2,
+    "expected_if_independent": 1.187,
+    "shared_haplotypes": [
+     "H:HG02572.h2",
+     "H:HG02886.h1"
+    ],
+    "table": [
+     [
+      2,
+      8
+     ],
+     [
+      24,
+      185
+     ]
+    ],
+    "fisher_p_two_sided": 0.3373398300942743,
+    "individuals_a": 9,
+    "individuals_b": 23,
+    "overlap_individuals": 4,
+    "shared_individuals": [
+     "HG02572",
+     "HG02886",
+     "NA19240",
+     "NA21487"
+    ],
+    "fisher_p_individual": 0.09446184283461548
+   },
+   {
+    "a": "chr10 Block D",
+    "b": "chr22:32.29Mb",
+    "n_a": 10,
+    "n_b": 13,
+    "overlap_haps": 1,
+    "expected_if_independent": 0.594,
+    "shared_haplotypes": [
+     "G:NA19239.h1"
+    ],
+    "table": [
+     [
+      1,
+      9
+     ],
+     [
+      12,
+      197
+     ]
+    ],
+    "fisher_p_two_sided": 0.46491144615378466,
+    "individuals_a": 9,
+    "individuals_b": 12,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "NA19239",
+     "NA19240"
+    ],
+    "fisher_p_individual": 0.2617071873693226
+   },
+   {
+    "a": "chr18:77.97Mb (PARD6G)",
+    "b": "chr19:50.49Mb (VRK3)",
+    "n_a": 11,
+    "n_b": 23,
+    "overlap_haps": 1,
+    "expected_if_independent": 1.155,
+    "shared_haplotypes": [
+     "G:HG02769.h2"
+    ],
+    "table": [
+     [
+      1,
+      10
+     ],
+     [
+      22,
+      186
+     ]
+    ],
+    "fisher_p_two_sided": 1.0,
+    "individuals_a": 9,
+    "individuals_b": 20,
+    "overlap_individuals": 1,
+    "shared_individuals": [
+     "HG02769"
+    ],
+    "fisher_p_individual": 1.0
+   },
+   {
+    "a": "chr18:77.97Mb (PARD6G)",
+    "b": "chr5:99.49Mb",
+    "n_a": 11,
+    "n_b": 26,
+    "overlap_haps": 2,
+    "expected_if_independent": 1.306,
+    "shared_haplotypes": [
+     "G:HG02769.h1",
+     "G:NA19347.h1"
+    ],
+    "table": [
+     [
+      2,
+      9
+     ],
+     [
+      24,
+      184
+     ]
+    ],
+    "fisher_p_two_sided": 0.6242097851079905,
+    "individuals_a": 9,
+    "individuals_b": 23,
+    "overlap_individuals": 4,
+    "shared_individuals": [
+     "HG02769",
+     "NA19347",
+     "NA20355",
+     "NA21487"
+    ],
+    "fisher_p_individual": 0.09446184283461548
+   },
+   {
+    "a": "chr18:77.97Mb (PARD6G)",
+    "b": "chr22:32.29Mb",
+    "n_a": 11,
+    "n_b": 13,
+    "overlap_haps": 2,
+    "expected_if_independent": 0.653,
+    "shared_haplotypes": [
+     "G:HG02769.h1",
+     "G:NA19347.h1"
+    ],
+    "table": [
+     [
+      2,
+      9
+     ],
+     [
+      11,
+      197
+     ]
+    ],
+    "fisher_p_two_sided": 0.13208124519680864,
+    "individuals_a": 9,
+    "individuals_b": 12,
+    "overlap_individuals": 2,
+    "shared_individuals": [
+     "HG02769",
+     "NA19347"
+    ],
+    "fisher_p_individual": 0.2617071873693226
+   },
+   {
+    "a": "chr19:50.49Mb (VRK3)",
+    "b": "chr5:99.49Mb",
+    "n_a": 23,
+    "n_b": 26,
+    "overlap_haps": 5,
+    "expected_if_independent": 2.731,
+    "shared_haplotypes": [
+     "G:HG02011.h1",
+     "G:NA19331.h2",
+     "H:HG03098.h1",
+     "H:HG03486.h2",
+     "H:NA18906.h2"
+    ],
+    "table": [
+     [
+      5,
+      18
+     ],
+     [
+      21,
+      175
+     ]
+    ],
+    "fisher_p_two_sided": 0.163505852117864,
+    "individuals_a": 20,
+    "individuals_b": 23,
+    "overlap_individuals": 8,
+    "shared_individuals": [
+     "HG02011",
+     "HG02282",
+     "HG02769",
+     "HG02886",
+     "HG03098",
+     "HG03486",
+     "NA18906",
+     "NA19331"
+    ],
+    "fisher_p_individual": 0.0341317927797264
+   },
+   {
+    "a": "chr19:50.49Mb (VRK3)",
+    "b": "chr22:32.29Mb",
+    "n_a": 23,
+    "n_b": 13,
+    "overlap_haps": 2,
+    "expected_if_independent": 1.365,
+    "shared_haplotypes": [
+     "G:HG03371.h2",
+     "G:NA19239.h1"
+    ],
+    "table": [
+     [
+      2,
+      21
+     ],
+     [
+      11,
+      185
+     ]
+    ],
+    "fisher_p_two_sided": 0.6323017763130515,
+    "individuals_a": 20,
+    "individuals_b": 12,
+    "overlap_individuals": 5,
+    "shared_individuals": [
+     "HG02282",
+     "HG02769",
+     "HG03371",
+     "NA19239",
+     "NA19317"
+    ],
+    "fisher_p_individual": 0.044028679361109664
+   },
+   {
+    "a": "chr5:99.49Mb",
+    "b": "chr22:32.29Mb",
+    "n_a": 26,
+    "n_b": 13,
+    "overlap_haps": 6,
+    "expected_if_independent": 1.543,
+    "shared_haplotypes": [
+     "G:HG02282.h2",
+     "G:HG02587.h1",
+     "G:HG02769.h1",
+     "G:NA19238.h2",
+     "G:NA19240.h2",
+     "G:NA19347.h1"
+    ],
+    "table": [
+     [
+      6,
+      20
+     ],
+     [
+      7,
+      186
+     ]
+    ],
+    "fisher_p_two_sided": 0.0015294165437809999,
+    "individuals_a": 23,
+    "individuals_b": 12,
+    "overlap_individuals": 6,
+    "shared_individuals": [
+     "HG02282",
+     "HG02587",
+     "HG02769",
+     "NA19238",
+     "NA19240",
+     "NA19347"
+    ],
+    "fisher_p_individual": 0.019102122566581062
+   }
+  ],
+  "pairwise_individual": [],
+  "population_breakdown": {
+   "ACB": {
+    "pop": "ACB",
+    "superpop": "AFR",
+    "n_haps": 16,
+    "chr1": 1,
+    "blockD": 1,
+    "chr18": 2,
+    "chr19": 3,
+    "chr5": 4,
+    "chr22": 1
+   },
+   "ASW": {
+    "pop": "ASW",
+    "superpop": "AFR",
+    "n_haps": 10,
+    "chr1": 3,
+    "blockD": 0,
+    "chr18": 1,
+    "chr19": 1,
+    "chr5": 1,
+    "chr22": 1
+   },
+   "ESN": {
+    "pop": "ESN",
+    "superpop": "AFR",
+    "n_haps": 8,
+    "chr1": 1,
+    "blockD": 1,
+    "chr18": 0,
+    "chr19": 2,
+    "chr5": 0,
+    "chr22": 1
+   },
+   "GWD": {
+    "pop": "GWD",
+    "superpop": "AFR",
+    "n_haps": 26,
+    "chr1": 0,
+    "blockD": 3,
+    "chr18": 4,
+    "chr19": 4,
+    "chr5": 8,
+    "chr22": 2
+   },
+   "LWK": {
+    "pop": "LWK",
+    "superpop": "AFR",
+    "n_haps": 12,
+    "chr1": 4,
+    "blockD": 1,
+    "chr18": 1,
+    "chr19": 2,
+    "chr5": 3,
+    "chr22": 3
+   },
+   "MSL": {
+    "pop": "MSL",
+    "superpop": "AFR",
+    "n_haps": 14,
+    "chr1": 1,
+    "blockD": 1,
+    "chr18": 1,
+    "chr19": 2,
+    "chr5": 3,
+    "chr22": 2
+   },
+   "YRI": {
+    "pop": "YRI",
+    "superpop": "AFR",
+    "n_haps": 10,
+    "chr1": 0,
+    "blockD": 2,
+    "chr18": 0,
+    "chr19": 4,
+    "chr5": 3,
+    "chr22": 3
+   },
+   "CLM": {
+    "pop": "CLM",
+    "superpop": "AMR",
+    "n_haps": 12,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "MXL": {
+    "pop": "MXL",
+    "superpop": "AMR",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "PEL": {
+    "pop": "PEL",
+    "superpop": "AMR",
+    "n_haps": 12,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "PUR": {
+    "pop": "PUR",
+    "superpop": "AMR",
+    "n_haps": 22,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 1,
+    "chr19": 5,
+    "chr5": 1,
+    "chr22": 0
+   },
+   "CDX": {
+    "pop": "CDX",
+    "superpop": "EAS",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "CHB": {
+    "pop": "CHB",
+    "superpop": "EAS",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "CHS": {
+    "pop": "CHS",
+    "superpop": "EAS",
+    "n_haps": 12,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "JPT": {
+    "pop": "JPT",
+    "superpop": "EAS",
+    "n_haps": 4,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "KHV": {
+    "pop": "KHV",
+    "superpop": "EAS",
+    "n_haps": 8,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "CEU": {
+    "pop": "CEU",
+    "superpop": "EUR",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "FIN": {
+    "pop": "FIN",
+    "superpop": "EUR",
+    "n_haps": 6,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "GBR": {
+    "pop": "GBR",
+    "superpop": "EUR",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "IBS": {
+    "pop": "IBS",
+    "superpop": "EUR",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "TSI": {
+    "pop": "TSI",
+    "superpop": "EUR",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "BEB": {
+    "pop": "BEB",
+    "superpop": "SAS",
+    "n_haps": 4,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "GIH": {
+    "pop": "GIH",
+    "superpop": "SAS",
+    "n_haps": 2,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "ITU": {
+    "pop": "ITU",
+    "superpop": "SAS",
+    "n_haps": 4,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "PJL": {
+    "pop": "PJL",
+    "superpop": "SAS",
+    "n_haps": 4,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "STU": {
+    "pop": "STU",
+    "superpop": "SAS",
+    "n_haps": 4,
+    "chr1": 0,
+    "blockD": 0,
+    "chr18": 0,
+    "chr19": 0,
+    "chr5": 0,
+    "chr22": 0
+   },
+   "UNK": {
+    "pop": "UNK",
+    "superpop": "UNK",
+    "n_haps": 15,
+    "chr1": 1,
+    "blockD": 1,
+    "chr18": 1,
+    "chr19": 0,
+    "chr5": 3,
+    "chr22": 0
+   }
+  },
+  "samples_in_both_panels": [
+   "HG00733",
+   "HG02818"
+  ],
+  "superpop_haplotype_counts": {
+   "EUR": 14,
+   "EAS": 28,
+   "AMR": 48,
+   "AFR": 96,
+   "SAS": 18,
+   "UNK": 15
+  },
+  "haplotypes_carrying_multiple": {
+   "G:HG02011.h1": {
+    "loci": [
+     "chr19:50.49Mb (VRK3)",
+     "chr5:99.49Mb"
+    ],
+    "pop": "ACB"
+   },
+   "G:HG02282.h2": {
+    "loci": [
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "ACB"
+   },
+   "G:HG02587.h1": {
+    "loci": [
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "GWD"
+   },
+   "G:HG02769.h1": {
+    "loci": [
+     "chr18:77.97Mb (PARD6G)",
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "GWD"
+   },
+   "G:HG02769.h2": {
+    "loci": [
+     "chr18:77.97Mb (PARD6G)",
+     "chr19:50.49Mb (VRK3)"
+    ],
+    "pop": "GWD"
+   },
+   "G:HG03371.h2": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr19:50.49Mb (VRK3)",
+     "chr22:32.29Mb"
+    ],
+    "pop": "ESN"
+   },
+   "G:NA19238.h2": {
+    "loci": [
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "YRI"
+   },
+   "G:NA19239.h1": {
+    "loci": [
+     "chr10 Block D",
+     "chr19:50.49Mb (VRK3)",
+     "chr22:32.29Mb"
+    ],
+    "pop": "YRI"
+   },
+   "G:NA19240.h2": {
+    "loci": [
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "YRI"
+   },
+   "G:NA19331.h2": {
+    "loci": [
+     "chr19:50.49Mb (VRK3)",
+     "chr5:99.49Mb"
+    ],
+    "pop": "LWK"
+   },
+   "G:NA19347.h1": {
+    "loci": [
+     "chr18:77.97Mb (PARD6G)",
+     "chr5:99.49Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "LWK"
+   },
+   "G:NA19347.h2": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr22:32.29Mb"
+    ],
+    "pop": "LWK"
+   },
+   "G:NA19434.h1": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr10 Block D"
+    ],
+    "pop": "LWK"
+   },
+   "G:NA21487.h1": {
+    "loci": [
+     "chr10 Block D",
+     "chr18:77.97Mb (PARD6G)"
+    ],
+    "pop": "UNK"
+   },
+   "H:HG01891.h2": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr18:77.97Mb (PARD6G)"
+    ],
+    "pop": "ACB"
+   },
+   "H:HG02572.h2": {
+    "loci": [
+     "chr10 Block D",
+     "chr5:99.49Mb"
+    ],
+    "pop": "GWD"
+   },
+   "H:HG02886.h1": {
+    "loci": [
+     "chr10 Block D",
+     "chr5:99.49Mb"
+    ],
+    "pop": "GWD"
+   },
+   "H:HG03098.h1": {
+    "loci": [
+     "chr19:50.49Mb (VRK3)",
+     "chr5:99.49Mb"
+    ],
+    "pop": "MSL"
+   },
+   "H:HG03486.h2": {
+    "loci": [
+     "chr19:50.49Mb (VRK3)",
+     "chr5:99.49Mb"
+    ],
+    "pop": "MSL"
+   },
+   "H:HG03579.h1": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr10 Block D"
+    ],
+    "pop": "MSL"
+   },
+   "H:NA18906.h2": {
+    "loci": [
+     "chr19:50.49Mb (VRK3)",
+     "chr5:99.49Mb"
+    ],
+    "pop": "YRI"
+   },
+   "H:NA20129.h1": {
+    "loci": [
+     "chr1:197.78Mb",
+     "chr19:50.49Mb (VRK3)"
+    ],
+    "pop": "ASW"
+   }
+  }
+ },
+ "checkB_directionality": {
+  "chr1": {
+   "label": "chr1:197.78Mb",
+   "allSNP": {
+    "denisova_called_sites": 199,
+    "denisova_vs_carriers": 0.0356,
+    "denisova_vs_closest_carriers": 0.0251,
+    "denisova_vs_other_carriers": 0.0396,
+    "closest_carriers": [
+     "G:NA19331.h1",
+     "H:HG03579.h1",
+     "H:NA20129.h1"
+    ],
+    "denisova_vs_noncarriers": 0.3753,
+    "within_carriers": 0.0572,
+    "carriers_vs_noncarriers": 0.3966,
+    "denisova_derived_sharing_carriers": 0.946,
+    "denisova_derived_sharing_noncarriers": 0.091,
+    "altai_vs_carriers": 0.3459,
+    "altai_vs_noncarriers": 0.1351,
+    "carrier_ranking": [
+     [
+      "G:NA19331.h1",
+      "LWK",
+      0.0251
+     ],
+     [
+      "H:HG03579.h1",
+      "MSL",
+      0.0251
+     ],
+     [
+      "H:NA20129.h1",
+      "ASW",
+      0.0251
+     ],
+     [
+      "H:HG01891.h2",
+      "ACB",
+      0.0302
+     ],
+     [
+      "G:HG03371.h2",
+      "ESN",
+      0.0402
+     ],
+     [
+      "G:NA19347.h2",
+      "LWK",
+      0.0402
+     ],
+     [
+      "G:NA19434.h1",
+      "LWK",
+      0.0402
+     ],
+     [
+      "G:NA19434.h2",
+      "LWK",
+      0.0402
+     ],
+     [
+      "G:NA19705.h1",
+      "ASW",
+      0.0402
+     ],
+     [
+      "G:NA19983.h1",
+      "ASW",
+      0.0402
+     ],
+     [
+      "H:NA21309.h2",
+      "UNK",
+      0.0452
+     ]
+    ]
+   },
+   "TV": {
+    "denisova_called_sites": 47,
+    "denisova_vs_carriers": 0.0542,
+    "denisova_vs_closest_carriers": 0.0213,
+    "denisova_vs_other_carriers": 0.0665,
+    "closest_carriers": [
+     "H:HG01891.h2",
+     "H:HG03579.h1",
+     "H:NA20129.h1"
+    ],
+    "denisova_vs_noncarriers": 0.297,
+    "within_carriers": 0.0754,
+    "carriers_vs_noncarriers": 0.3361,
+    "denisova_derived_sharing_carriers": 0.926,
+    "denisova_derived_sharing_noncarriers": 0.014,
+    "altai_vs_carriers": 0.3182,
+    "altai_vs_noncarriers": 0.1049,
+    "carrier_ranking": [
+     [
+      "H:HG01891.h2",
+      "ACB",
+      0.0213
+     ],
+     [
+      "H:HG03579.h1",
+      "MSL",
+      0.0213
+     ],
+     [
+      "H:NA20129.h1",
+      "ASW",
+      0.0213
+     ],
+     [
+      "H:NA21309.h2",
+      "UNK",
+      0.0426
+     ],
+     [
+      "G:HG03371.h2",
+      "ESN",
+      0.0638
+     ],
+     [
+      "G:NA19331.h1",
+      "LWK",
+      0.0638
+     ],
+     [
+      "G:NA19434.h2",
+      "LWK",
+      0.0638
+     ],
+     [
+      "G:NA19705.h1",
+      "ASW",
+      0.0638
+     ],
+     [
+      "G:NA19983.h1",
+      "ASW",
+      0.0638
+     ],
+     [
+      "G:NA19347.h2",
+      "LWK",
+      0.0851
+     ],
+     [
+      "G:NA19434.h1",
+      "LWK",
+      0.0851
+     ]
+    ]
+   }
+  },
+  "blockD": {
+   "label": "chr10 Block D",
+   "allSNP": {
+    "denisova_called_sites": 216,
+    "denisova_vs_carriers": 0.0722,
+    "denisova_vs_closest_carriers": 0.0556,
+    "denisova_vs_other_carriers": 0.0794,
+    "closest_carriers": [
+     "G:NA19434.h1",
+     "H:HG03579.h1",
+     "G:HG03520.h1"
+    ],
+    "denisova_vs_noncarriers": 0.2978,
+    "within_carriers": 0.0408,
+    "carriers_vs_noncarriers": 0.3287,
+    "denisova_derived_sharing_carriers": 0.964,
+    "denisova_derived_sharing_noncarriers": 0.094,
+    "altai_vs_carriers": 0.3078,
+    "altai_vs_noncarriers": 0.0881,
+    "carrier_ranking": [
+     [
+      "G:NA19434.h1",
+      "LWK",
+      0.0417
+     ],
+     [
+      "H:HG03579.h1",
+      "MSL",
+      0.0509
+     ],
+     [
+      "G:HG03520.h1",
+      "ESN",
+      0.0741
+     ],
+     [
+      "G:NA19239.h1",
+      "YRI",
+      0.0787
+     ],
+     [
+      "G:NA19240.h1",
+      "YRI",
+      0.0787
+     ],
+     [
+      "G:NA21487.h1",
+      "UNK",
+      0.0787
+     ],
+     [
+      "H:HG02145.h2",
+      "ACB",
+      0.0787
+     ],
+     [
+      "H:HG02572.h1",
+      "GWD",
+      0.0787
+     ],
+     [
+      "H:HG02572.h2",
+      "GWD",
+      0.0787
+     ],
+     [
+      "H:HG02886.h1",
+      "GWD",
+      0.0833
+     ]
+    ]
+   },
+   "TV": {
+    "denisova_called_sites": 66,
+    "denisova_vs_carriers": 0.0697,
+    "denisova_vs_closest_carriers": 0.0455,
+    "denisova_vs_other_carriers": 0.0801,
+    "closest_carriers": [
+     "H:HG03579.h1",
+     "G:NA19434.h1",
+     "H:HG02572.h1"
+    ],
+    "denisova_vs_noncarriers": 0.3523,
+    "within_carriers": 0.0591,
+    "carriers_vs_noncarriers": 0.3746,
+    "denisova_derived_sharing_carriers": 1.0,
+    "denisova_derived_sharing_noncarriers": 0.002,
+    "altai_vs_carriers": 0.3182,
+    "altai_vs_noncarriers": 0.0657,
+    "carrier_ranking": [
+     [
+      "H:HG03579.h1",
+      "MSL",
+      0.0303
+     ],
+     [
+      "G:NA19434.h1",
+      "LWK",
+      0.0455
+     ],
+     [
+      "H:HG02572.h1",
+      "GWD",
+      0.0606
+     ],
+     [
+      "H:HG02886.h1",
+      "GWD",
+      0.0606
+     ],
+     [
+      "G:HG03520.h1",
+      "ESN",
+      0.0758
+     ],
+     [
+      "H:HG02145.h2",
+      "ACB",
+      0.0758
+     ],
+     [
+      "H:HG02572.h2",
+      "GWD",
+      0.0758
+     ],
+     [
+      "G:NA19239.h1",
+      "YRI",
+      0.0909
+     ],
+     [
+      "G:NA19240.h1",
+      "YRI",
+      0.0909
+     ],
+     [
+      "G:NA21487.h1",
+      "UNK",
+      0.0909
+     ]
+    ]
+   }
+  },
+  "chr19": {
+   "label": "chr19:50.49Mb (VRK3)",
+   "allSNP": {
+    "denisova_called_sites": 301,
+    "denisova_vs_carriers": 0.4605,
+    "denisova_vs_closest_carriers": 0.4485,
+    "denisova_vs_other_carriers": 0.4657,
+    "closest_carriers": [
+     "H:HG02886.h2",
+     "H:HG00735.h1",
+     "H:HG01109.h2",
+     "H:HG02630.h2",
+     "H:NA18906.h2",
+     "H:HG00733.h2",
+     "H:NA18906.h1"
+    ],
+    "denisova_vs_noncarriers": 0.0406,
+    "within_carriers": 0.0358,
+    "carriers_vs_noncarriers": 0.4851,
+    "denisova_derived_sharing_carriers": 0.051,
+    "denisova_derived_sharing_noncarriers": 0.954,
+    "altai_vs_carriers": 0.4705,
+    "altai_vs_noncarriers": 0.0504,
+    "carrier_ranking": [
+     [
+      "H:HG02886.h2",
+      "GWD",
+      0.4419
+     ],
+     [
+      "H:HG00735.h1",
+      "PUR",
+      0.4485
+     ],
+     [
+      "H:HG01109.h2",
+      "PUR",
+      0.4485
+     ],
+     [
+      "H:HG02630.h2",
+      "GWD",
+      0.4485
+     ],
+     [
+      "H:NA18906.h2",
+      "YRI",
+      0.4485
+     ],
+     [
+      "H:HG00733.h2",
+      "PUR",
+      0.4518
+     ],
+     [
+      "H:NA18906.h1",
+      "YRI",
+      0.4518
+     ],
+     [
+      "H:HG03098.h1",
+      "MSL",
+      0.4551
+     ],
+     [
+      "H:NA20129.h1",
+      "ASW",
+      0.4551
+     ],
+     [
+      "H:HG02630.h1",
+      "GWD",
+      0.4585
+     ],
+     [
+      "H:HG03486.h2",
+      "MSL",
+      0.4585
+     ],
+     [
+      "G:HG02282.h1",
+      "ACB",
+      0.4618
+     ],
+     [
+      "G:HG00732.h2",
+      "PUR",
+      0.4684
+     ],
+     [
+      "G:HG00733.h2",
+      "PUR",
+      0.4684
+     ],
+     [
+      "G:HG02011.h1",
+      "ACB",
+      0.4684
+     ],
+     [
+      "G:HG02554.h1",
+      "ACB",
+      0.4684
+     ],
+     [
+      "G:HG02769.h2",
+      "GWD",
+      0.4684
+     ],
+     [
+      "G:HG03371.h2",
+      "ESN",
+      0.4684
+     ],
+     [
+      "G:NA19129.h1",
+      "YRI",
+      0.4684
+     ],
+     [
+      "G:NA19317.h2",
+      "LWK",
+      0.4684
+     ],
+     [
+      "G:HG02953.h1",
+      "ESN",
+      0.4718
+     ],
+     [
+      "G:NA19239.h1",
+      "YRI",
+      0.4718
+     ],
+     [
+      "G:NA19331.h2",
+      "LWK",
+      0.4718
+     ]
+    ]
+   },
+   "TV": {
+    "denisova_called_sites": 81,
+    "denisova_vs_carriers": 0.3527,
+    "denisova_vs_closest_carriers": 0.3404,
+    "denisova_vs_other_carriers": 0.358,
+    "closest_carriers": [
+     "H:HG00735.h1",
+     "H:HG01109.h2",
+     "H:HG02630.h2",
+     "H:NA18906.h2",
+     "H:HG02886.h2",
+     "H:NA20129.h1",
+     "G:HG00732.h2"
+    ],
+    "denisova_vs_noncarriers": 0.0439,
+    "within_carriers": 0.0191,
+    "carriers_vs_noncarriers": 0.3913,
+    "denisova_derived_sharing_carriers": 0.0,
+    "denisova_derived_sharing_noncarriers": 0.919,
+    "altai_vs_carriers": 0.3527,
+    "altai_vs_noncarriers": 0.0439,
+    "carrier_ranking": [
+     [
+      "H:HG00735.h1",
+      "PUR",
+      0.3333
+     ],
+     [
+      "H:HG01109.h2",
+      "PUR",
+      0.3333
+     ],
+     [
+      "H:HG02630.h2",
+      "GWD",
+      0.3333
+     ],
+     [
+      "H:NA18906.h2",
+      "YRI",
+      0.3333
+     ],
+     [
+      "H:HG02886.h2",
+      "GWD",
+      0.3457
+     ],
+     [
+      "H:NA20129.h1",
+      "ASW",
+      0.3457
+     ],
+     [
+      "G:HG00732.h2",
+      "PUR",
+      0.358
+     ],
+     [
+      "G:HG00733.h2",
+      "PUR",
+      0.358
+     ],
+     [
+      "G:HG02011.h1",
+      "ACB",
+      0.358
+     ],
+     [
+      "G:HG02282.h1",
+      "ACB",
+      0.358
+     ],
+     [
+      "G:HG02554.h1",
+      "ACB",
+      0.358
+     ],
+     [
+      "G:HG02769.h2",
+      "GWD",
+      0.358
+     ],
+     [
+      "G:HG02953.h1",
+      "ESN",
+      0.358
+     ],
+     [
+      "G:HG03371.h2",
+      "ESN",
+      0.358
+     ],
+     [
+      "G:NA19129.h1",
+      "YRI",
+      0.358
+     ],
+     [
+      "G:NA19239.h1",
+      "YRI",
+      0.358
+     ],
+     [
+      "G:NA19317.h2",
+      "LWK",
+      0.358
+     ],
+     [
+      "G:NA19331.h2",
+      "LWK",
+      0.358
+     ],
+     [
+      "H:HG00733.h2",
+      "PUR",
+      0.358
+     ],
+     [
+      "H:HG02630.h1",
+      "GWD",
+      0.358
+     ],
+     [
+      "H:HG03098.h1",
+      "MSL",
+      0.358
+     ],
+     [
+      "H:HG03486.h2",
+      "MSL",
+      0.358
+     ],
+     [
+      "H:NA18906.h1",
+      "YRI",
+      0.358
+     ]
+    ]
+   }
+  },
+  "chr18": {
+   "label": "chr18:77.97Mb (PARD6G)",
+   "allSNP": {
+    "denisova_called_sites": 167,
+    "denisova_vs_carriers": 0.0795,
+    "denisova_vs_closest_carriers": 0.0699,
+    "denisova_vs_other_carriers": 0.0831,
+    "closest_carriers": [
+     "G:HG02818.h2",
+     "G:NA21487.h1",
+     "H:HG02818.h2"
+    ],
+    "denisova_vs_noncarriers": 0.2413,
+    "within_carriers": 0.0287,
+    "carriers_vs_noncarriers": 0.2952,
+    "denisova_derived_sharing_carriers": 0.955,
+    "denisova_derived_sharing_noncarriers": 0.065,
+    "altai_vs_carriers": 0.2267,
+    "altai_vs_noncarriers": 0.068,
+    "carrier_ranking": [
+     [
+      "G:HG02818.h2",
+      "GWD",
+      0.0659
+     ],
+     [
+      "G:NA21487.h1",
+      "UNK",
+      0.0719
+     ],
+     [
+      "H:HG02818.h2",
+      "GWD",
+      0.0719
+     ],
+     [
+      "G:HG02769.h1",
+      "GWD",
+      0.0778
+     ],
+     [
+      "G:HG02769.h2",
+      "GWD",
+      0.0778
+     ],
+     [
+      "G:NA20355.h2",
+      "ASW",
+      0.0778
+     ],
+     [
+      "H:HG01243.h2",
+      "PUR",
+      0.0778
+     ],
+     [
+      "H:HG01891.h2",
+      "ACB",
+      0.0778
+     ],
+     [
+      "H:HG03453.h1",
+      "MSL",
+      0.0778
+     ],
+     [
+      "G:HG01890.h2",
+      "ACB",
+      0.0838
+     ],
+     [
+      "G:NA19347.h1",
+      "LWK",
+      0.1138
+     ]
+    ]
+   },
+   "TV": {
+    "denisova_called_sites": 47,
+    "denisova_vs_carriers": 0.089,
+    "denisova_vs_closest_carriers": 0.0851,
+    "denisova_vs_other_carriers": 0.0904,
+    "closest_carriers": [
+     "G:HG01890.h2",
+     "G:HG02769.h1",
+     "G:HG02769.h2"
+    ],
+    "denisova_vs_noncarriers": 0.2095,
+    "within_carriers": 0.023,
+    "carriers_vs_noncarriers": 0.3191,
+    "denisova_derived_sharing_carriers": 1.0,
+    "denisova_derived_sharing_noncarriers": 0.196,
+    "altai_vs_carriers": 0.2443,
+    "altai_vs_noncarriers": 0.052,
+    "carrier_ranking": [
+     [
+      "G:HG01890.h2",
+      "ACB",
+      0.0851
+     ],
+     [
+      "G:HG02769.h1",
+      "GWD",
+      0.0851
+     ],
+     [
+      "G:HG02769.h2",
+      "GWD",
+      0.0851
+     ],
+     [
+      "G:HG02818.h2",
+      "GWD",
+      0.0851
+     ],
+     [
+      "G:NA20355.h2",
+      "ASW",
+      0.0851
+     ],
+     [
+      "G:NA21487.h1",
+      "UNK",
+      0.0851
+     ],
+     [
+      "H:HG01243.h2",
+      "PUR",
+      0.0851
+     ],
+     [
+      "H:HG01891.h2",
+      "ACB",
+      0.0851
+     ],
+     [
+      "H:HG02818.h2",
+      "GWD",
+      0.0851
+     ],
+     [
+      "H:HG03453.h1",
+      "MSL",
+      0.0851
+     ],
+     [
+      "G:NA19347.h1",
+      "LWK",
+      0.1277
+     ]
+    ]
+   }
+  }
+ },
+ "checkB_recombination_coldspot": {
+  "n_chr22_windows": 4030,
+  "n_chr22_windows_ok": 3571,
+  "n_chr22_windows_with_rate": 3403,
+  "n_genomewide_windows": 279163,
+  "genomewide_rate_quantiles": {
+   "5": 0.007148531765750477,
+   "10": 0.041714181789416216,
+   "25": 0.14030281041712556,
+   "50": 0.4492266149872156,
+   "75": 1.4971660451088553,
+   "90": 3.8574459482378036
+  },
+  "chr22_rate_quantiles": {
+   "5": 0.03735538842177349,
+   "10": 0.06952230754638548,
+   "25": 0.2177551211771181,
+   "50": 0.9041657811806895,
+   "75": 2.966592269321274,
+   "90": 6.055258807787253
+  },
+  "stretches": {
+   "blockD": {
+    "label": "chr10 Block D",
+    "hg19": [
+     66426000,
+     66460000
+    ],
+    "rate_cM_per_Mb": 0.4033757075882918,
+    "genomewide_percentile": 47.52,
+    "chr22_percentile": 35.26,
+    "chr22_ok_windows_percentile": 35.61,
+    "same_chrom_percentile": 43.19
+   },
+   "chr5": {
+    "label": "chr5:99.49Mb",
+    "hg19": [
+     99490000,
+     99524000
+    ],
+    "rate_cM_per_Mb": 0.1432906061504682,
+    "genomewide_percentile": 25.38,
+    "chr22_percentile": 18.84,
+    "chr22_ok_windows_percentile": 19.02,
+    "same_chrom_percentile": 24.88
+   },
+   "chr19": {
+    "label": "chr19:50.49Mb (VRK3)",
+    "hg19": [
+     50490000,
+     50524000
+    ],
+    "rate_cM_per_Mb": 0.11269867069659886,
+    "genomewide_percentile": 21.31,
+    "chr22_percentile": 15.72,
+    "chr22_ok_windows_percentile": 15.88,
+    "same_chrom_percentile": 18.52
+   },
+   "chr18": {
+    "label": "chr18:77.97Mb (PARD6G)",
+    "hg19": [
+     77966000,
+     78000000
+    ],
+    "rate_cM_per_Mb": 0.15371238836123396,
+    "genomewide_percentile": 26.67,
+    "chr22_percentile": 19.78,
+    "chr22_ok_windows_percentile": 19.97,
+    "same_chrom_percentile": 22.01
+   },
+   "chr1": {
+    "label": "chr1:197.78Mb",
+    "hg19": [
+     197776000,
+     197810000
+    ],
+    "rate_cM_per_Mb": 0.24287947368861748,
+    "genomewide_percentile": 36.05,
+    "chr22_percentile": 26.65,
+    "chr22_ok_windows_percentile": 26.91,
+    "same_chrom_percentile": 41.0
+   },
+   "chr22": {
+    "label": "chr22:32.29Mb",
+    "hg19": [
+     32685987,
+     32715987
+    ],
+    "rate_cM_per_Mb": 0.41531524213406595,
+    "genomewide_percentile": 48.18,
+    "chr22_percentile": 35.67,
+    "chr22_ok_windows_percentile": 36.02,
+    "same_chrom_percentile": 35.17
+   }
+  },
+  "divergence_vs_recombination_chr22": {
+   "mean_pdist_all": {
+    "spearman_vs_rate": 0.4086,
+    "pearson_vs_rate": 0.2375,
+    "top5pct_threshold": 0.15344562615528368,
+    "n_top": 169,
+    "median_rate_top": 1.425295232931311,
+    "median_rate_rest": 0.8561080774409835,
+    "frac_top_in_lowest_quartile_rate": 0.07692307692307693,
+    "frac_top_in_lowest_decile_rate": 0.01775147928994083,
+    "median_rate_percentile_of_top": 59.006758742286216,
+    "median_divergence_by_rate_quartile_low_to_high": [
+     0.08322591846275587,
+     0.10414500710411081,
+     0.11008891464904577,
+     0.115490403425134
+    ]
+   },
+   "mean_pdist_afr": {
+    "spearman_vs_rate": 0.4491,
+    "pearson_vs_rate": 0.271,
+    "top5pct_threshold": 0.15660122836047288,
+    "n_top": 169,
+    "median_rate_top": 1.486892900769094,
+    "median_rate_rest": 0.852227424818318,
+    "frac_top_in_lowest_quartile_rate": 0.05325443786982249,
+    "frac_top_in_lowest_decile_rate": 0.011834319526627219,
+    "median_rate_percentile_of_top": 59.682632970908024,
+    "median_divergence_by_rate_quartile_low_to_high": [
+     0.08515399490104572,
+     0.10895675437688199,
+     0.11570991745160764,
+     0.12043041861469858
+    ]
+   },
+   "pi_per_kb": {
+    "spearman_vs_rate": 0.5548,
+    "pearson_vs_rate": 0.3304,
+    "top5pct_threshold": 2.3641769933770194,
+    "n_top": 169,
+    "median_rate_top": 2.512027260051577,
+    "median_rate_rest": 0.8444304750036356,
+    "frac_top_in_lowest_quartile_rate": 0.023668639053254437,
+    "frac_top_in_lowest_decile_rate": 0.0,
+    "median_rate_percentile_of_top": 71.84836908610049,
+    "median_divergence_by_rate_quartile_low_to_high": [
+     0.6456843857730769,
+     1.0520819404298103,
+     1.2418961641042827,
+     1.3785451624283458
+    ]
+   }
+  },
+  "sensitivity_nonoverlapping": {
+   "mean_pdist_all": 0.4058,
+   "mean_pdist_afr": 0.4517,
+   "pi_per_kb": 0.5489,
+   "n": 1122
+  },
+  "chr22_32290000_window": {
+   "s38": 32290000,
+   "e38": 32320000,
+   "n_sites": 556,
+   "hg19": [
+    32685988,
+    32715987
+   ],
+   "rate": 0.41531773300903607,
+   "mean_pdist_all": 0.21592169046742773,
+   "mean_pdist_afr": 0.2077983168230707,
+   "pi_per_kb": 4.001748663329661,
+   "status": "ok"
+  }
+ },
+ "non_african_presence": {
+  "chr1:197.78Mb": "No carrier labelled non-African. 10 AFR + 1 UNK (H:NA21309.h2; HPRC sample absent from the 1000G population table).",
+  "chr18:77.97Mb (PARD6G)": "One carrier labelled AMR/PUR (H:HG01243.h2, Puerto Rican, an admixed population) + 1 UNK (G:NA21487.h1); other 9 AFR.",
+  "chr10 Block D": "9 AFR + 1 UNK (G:NA21487.h1).",
+  "chr19:50.49Mb (VRK3)": "18 AFR + 5 AMR/PUR.",
+  "chr5:99.49Mb": "22 AFR + 1 AMR/PUR + 3 UNK.",
+  "chr22:32.29Mb": "13 AFR."
+ }
+}
